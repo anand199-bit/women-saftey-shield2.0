@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">উইমেন সেফটি শিল্ড</string>
+
+    <!-- Notifications -->
+    <string name="sos_notification_channel">এসওএস সতর্কতা</string>
+    <string name="sos_notification_title">এসওএস সক্রিয়</string>
+    <string name="sos_notification_message">আপনার পরিচিতিদের জরুরি সতর্কতা পাঠানো হয়েছে</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">উইমেন সেফটি শিল্ড</string>
+    <string name="welcome_subtitle">আপনার সুরক্ষা, আমাদের অগ্রাধিকার 💖</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">সেফটি শিল্ড</string>
+    <string name="status_safe">আপনি নিরাপদ</string>
+    <string name="status_safe_desc">প্রয়োজনে সাহায্যের জন্য প্রস্তুত</string>
+    <string name="status_active">এসওএস সক্রিয়</string>
+    <string name="status_active_desc">জরুরি সতর্কতা পাঠানো হয়েছে</string>
+    <string name="battery_level">ব্যাটারি স্তর</string>
+    <string name="battery_charging">চার্জ হচ্ছে</string>
+    <string name="battery_low">ব্যাটারি কম!</string>
+    <string name="battery_health">ব্যাটারি স্বাস্থ্য: %s</string>
+    <string name="battery_health_good">ভালো</string>
+    <string name="battery_health_overheat">অতিরিক্ত গরম</string>
+    <string name="battery_health_dead">অচল</string>
+    <string name="battery_health_over_voltage">ওভার ভোল্টেজ</string>
+    <string name="battery_health_cold">ঠান্ডা</string>
+    <string name="unknown">অজানা</string>
+
+    <!-- Guardians -->
+    <string name="guardians_title">আমার অভিভাবক</string>
+    <string name="guardians_empty_title">কোনো অভিভাবক যোগ করা হয়নি</string>
+    <string name="guardians_empty_desc">বিশ্বস্ত ব্যক্তিদের যোগ করুন যারা\nআপনার জরুরি সতর্কতা পাবেন</string>
+    <string name="guardians_info">আপনার সুরক্ষা নেটওয়ার্ক - এই অভিভাবকরা জরুরি অবস্থার সময় এসএমএস এবং হোয়াটসঅ্যাপ সতর্কতা পাবেন</string>
+    <string name="add_guardian">অভিভাবক যোগ করুন</string>
+    <string name="delete_guardian">অভিভাবক সরান</string>
+    <string name="primary_guardian">প্রধান অভিভাবক</string>
+    <string name="make_primary">প্রধান করুন</string>
+    <string name="remove_primary">প্রধান সরান</string>
+    <string name="add_manually">ম্যানুয়ালি যোগ করুন</string>
+    <string name="add_from_contacts">কন্টাক্ট থেকে যোগ করুন</string>
+
+    <!-- Contacts (Legacy) -->
+    <string name="contacts_title">বিশ্বস্ত কন্টাক্ট</string>
+    <string name="contacts_empty_title">কোনো বিশ্বস্ত কন্টাক্ট নেই</string>
+    <string name="contacts_empty_desc">কন্টাক্ট যোগ করুন যারা\nআপনার জরুরি সতর্কতা পাবেন</string>
+    <string name="contacts_info">এই কন্টাক্টগুলো জরুরি অবস্থার সময় এসএমএস এবং হোয়াটসঅ্যাপ সতর্কতা পাবে</string>
+    <string name="add_contact">কন্টাক্ট যোগ করুন</string>
+    <string name="delete_contact">কন্টাক্ট মুছুন</string>
+    <string name="primary_contact">প্রধান কন্টাক্ট</string>
+
+    <!-- History -->
+    <string name="history_title">এসওএস ইতিহাস</string>
+    <string name="history_empty_title">কোনো এসওএস ইতিহাস নেই</string>
+    <string name="history_empty_desc">আপনার জরুরি সতর্কতাগুলো\nএখানে প্রদর্শিত হবে</string>
+    <string name="view_on_map">ম্যাপে দেখুন</string>
+    <string name="audio_recorded">অডিও রেকর্ড করা হয়েছে</string>
+    <string name="notified">অবহিত করা হয়েছে: %s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">সেটিংস</string>
+    <string name="emergency_triggers">জরুরি ট্রিগার</string>
+    <string name="alert_settings">সতর্কতা সেটিংস</string>
+    <string name="about">সম্পর্কে</string>
+    <string name="power_button">পাওয়ার বাটন</string>
+    <string name="power_button_desc">এসওএস ট্রিগার করতে পাওয়ার বাটন তিনবার টিপুন</string>
+    <string name="volume_button">ভলিউম বাটন</string>
+    <string name="volume_button_desc">এসওএস ট্রিগার করতে ভলিউম আপ বাটন ৫ বার টিপুন</string>
+    <string name="countdown_duration">কাউন্টডাউন সময়কাল</string>
+    <string name="countdown_desc">%d সেকেন্ড</string>
+    <string name="custom_message">কাস্টম এসওএস বার্তা</string>
+    <string name="custom_message_desc">ব্যক্তিগতকৃত জরুরি বার্তা ব্যবহার করুন</string>
+    <string name="edit_message">বার্তা সম্পাদনা করুন</string>
+    <string name="auto_recording">অটো রেকর্ডিং</string>
+    <string name="auto_recording_desc">এসওএস চলাকালীন স্বয়ংক্রিয়ভাবে অডিও রেকর্ড করুন</string>
+    <string name="app_version">অ্যাপ সংস্করণ</string>
+    <string name="privacy_policy">গোপনীয়তা নীতি</string>
+    <string name="privacy_policy_desc">আমাদের গোপনীয়তা নীতি দেখুন</string>
+    <string name="terms_of_service">পরিষেবার শর্তাবলী</string>
+    <string name="terms_desc">নিয়ম ও শর্তাবলী দেখুন</string>
+
+    <!-- Permissions -->
+    <string name="permissions_title">অনুমতি প্রয়োজন</string>
+    <string name="permissions_subtitle">আপনাকে নিরাপদ রাখতে আমাদের এই অনুমতিগুলো প্রয়োজন</string>
+    <string name="permission_location">লোকেশন</string>
+    <string name="permission_location_desc">জরুরি অবস্থায় আপনার লোকেশন শেয়ার করুন</string>
+    <string name="permission_sms">এসএমএস</string>
+    <string name="permission_sms_desc">এসএমএস-এর মাধ্যমে জরুরি সতর্কতা পাঠান</string>
+    <string name="permission_phone">ফোন</string>
+    <string name="permission_phone_desc">জরুরি কল করুন</string>
+    <string name="permission_microphone">মাইক্রোফোন</string>
+    <string name="permission_microphone_desc">জরুরি অবস্থার সময় অডিও রেকর্ড করুন</string>
+    <string name="permission_camera">ক্যামেরা</string>
+    <string name="permission_camera_desc">প্রয়োজনে ছবি/ভিডিও তুলুন</string>
+    <string name="permission_notifications">নোটিফিকেশন</string>
+    <string name="permission_notifications_desc">জরুরি সতর্কতা দেখান</string>
+    <string name="grant_permissions">অনুমতি দিন</string>
+    <string name="open_settings">সেটিংস খুলুন</string>
+    <string name="skip_for_now">আপাতত থাক</string>
+
+    <!-- Dialogs -->
+    <string name="emergency_alert">জরুরি সতর্কতা</string>
+    <string name="sending_sos_in">এসওএস পাঠানো হচ্ছে</string>
+    <string name="seconds">সেকেন্ডের মধ্যে</string>
+    <string name="send_now">এখনই পাঠান</string>
+    <string name="cancel">বাতিল করুন</string>
+    <string name="delete">মুছুন</string>
+    <string name="save">সংরক্ষণ করুন</string>
+    <string name="add">যোগ করুন</string>
+    <string name="dismiss">খারিজ করুন</string>
+    <string name="retry">আবার চেষ্টা করুন</string>
+    <string name="continue_text">চালিয়ে যান</string>
+
+    <!-- Error Messages -->
+    <string name="error_title">ত্রুটি</string>
+    <string name="error_no_contacts">অনুগ্রহ করে অন্তত একজন বিশ্বস্ত কন্টাক্ট যোগ করুন</string>
+    <string name="error_location">লোকেশন পেতে ব্যর্থ</string>
+    <string name="error_sms">এসএমএস পাঠাতে ব্যর্থ</string>
+    <string name="error_permission">অনুমতি অস্বীকার করা হয়েছে</string>
+
+    <!-- Success Messages -->
+    <string name="contact_added">কন্টাক্ট সফলভাবে যোগ করা হয়েছে</string>
+    <string name="contact_deleted">কন্টাক্ট মুছে ফেলা হয়েছে</string>
+    <string name="sos_sent">এসওএস সতর্কতা পাঠানো হয়েছে</string>
+    <string name="sos_cancelled">এসওএস বাতিল করা হয়েছে</string>
+
+    <!-- Auth -->
+    <string name="login">লগইন</string>
+    <string name="register">নিবন্ধন</string>
+    <string name="logout">লগআউট</string>
+    <string name="email">ইমেল</string>
+    <string name="password">পাসওয়ার্ড</string>
+    <string name="confirm_password">পাসওয়ার্ড নিশ্চিত করুন</string>
+    <string name="full_name">পুরো নাম</string>
+    <string name="phone_number">ফোন নম্বর</string>
+    <string name="welcome_back">স্বাগতম</string>
+    <string name="create_account">অ্যাকাউন্ট তৈরি করুন</string>
+    <string name="login_to_account">আপনার অ্যাকাউন্টে লগইন করুন</string>
+    <string name="join_for_safety">আপনার নিরাপত্তার জন্য আমাদের সাথে যোগ দিন</string>
+    <string name="dont_have_account">অ্যাকাউন্ট নেই?</string>
+    <string name="already_have_account">ইতিমধ্যেই অ্যাকাউন্ট আছে?</string>
+    <string name="password_strength_weak">দুর্বল</string>
+    <string name="password_strength_medium">মাঝারি</string>
+    <string name="password_strength_strong">শক্তিশালী</string>
+
+    <!-- Emergency Contacts -->
+    <string name="emergency_contacts">জরুরি কন্টাক্ট</string>
+    <string name="emergency_helplines">জরুরি হেল্পলাইন</string>
+    <string name="police_emergency">পুলিশ জরুরি</string>
+    <string name="ambulance">অ্যাম্বুলেন্স</string>
+    <string name="women_helpline">মহিলা হেল্পলাইন</string>
+    <string name="fire_brigade">দমকল বাহিনী</string>
+    <string name="call_now">এখনই কল করুন</string>
+    <string name="emergency_info">জরুরি পরিষেবাগুলোতে সরাসরি কল করতে কল বাটনে ট্যাপ করুন। এই নম্বরগুলো টোল-ফ্রি।</string>
+
+    <!-- Misc -->
+    <string name="loading">লোড হচ্ছে…</string>
+    <string name="please_wait">অনুগ্রহ করে অপেক্ষা করুন…</string>
+    <string name="back">পেছনে</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_service_name">উইমেন সেফটি অটো-হোয়াটসঅ্যাপ</string>
+    <string name="accessibility_service_description">এসওএস চলাকালীন আপনার অভিভাবকদের স্বয়ংক্রিয়ভাবে জরুরি হোয়াটসঅ্যাপ বার্তা পাঠাতে ব্যবহৃত হয়। এই পরিষেবাটি শুধুমাত্র জরুরি অবস্থার সময় সক্রিয় থাকে এবং বার্তা পাঠানোর জন্য শুধুমাত্র হোয়াটসঅ্যাপের সাথে ইন্টারঅ্যাক্ট করে।</string>
+
+    <!-- Language -->
+    <string name="language">ভাষা</string>
+    <string name="select_language">ভাষা নির্বাচন করুন</string>
+    <string name="english">ইংরেজি</string>
+    <string name="hindi">হিন্দি</string>
+    <string name="bengali">বাংলা</string>
+
+    <!-- Navigation & Tracking -->
+    <string name="safe_nav">নিরাপদ নেভিগেশন</string>
+    <string name="live_track">লাইভ ট্র্যাক</string>
+    <string name="start_sharing">শেয়ার করা শুরু করুন</string>
+    <string name="stop_tracking">ট্র্যাকিং বন্ধ করুন</string>
+    <string name="safe_navigation">নিরাপদ নেভিগেশন</string>
+    <string name="eta">পৌঁছানোর সময়</string>
+    <string name="distance">দূরত্ব</string>
+    <string name="start_safe_navigation">নিরাপদ নেভিগেশন শুরু করুন</string>
+    <string name="safest">সবচেয়ে নিরাপদ</string>
+    <string name="safety_score">নিরাপত্তা স্কোর: %d%%</string>
+
+    <!-- History Extra -->
+    <string name="cancelled">বাতিল করা হয়েছে</string>
+    <string name="delete_history">ইতিহাস মুছুন</string>
+
+    <!-- Guardians Extra -->
+    <string name="primary_guardians">প্রধান অভিভাবক</string>
+    <string name="other_guardians">অন্যান্য অভিভাবক</string>
+
+    <!-- Auth Extra -->
+    <string name="registration_failed">নিবন্ধন ব্যর্থ হয়েছে</string>
+    <string name="login_failed">লগইন ব্যর্থ হয়েছে</string>
+    <string name="please_fill_fields">অনুগ্রহ করে সব তথ্য পূরণ করুন</string>
+    <string name="ok">ঠিক আছে</string>
+    <string name="show_password">পাসওয়ার্ড দেখান</string>
+    <string name="hide_password">পাসওয়ার্ড লুকান</string>
+
+    <!-- Permissions Extra -->
+    <string name="background_location">ব্যাকগ্রাউন্ড লোকেশন</string>
+    <string name="auto_whatsapp">অটো হোয়াটসঅ্যাপ</string>
+
+    <!-- Emergency Extra -->
+    <string name="important_note">গুরুত্বপূর্ণ নোট</string>
+    <string name="child_helpline">চাইল্ড হেল্পলাইন</string>
+    <string name="national_emergency">জাতীয় জরুরি অবস্থা</string>
+    <string name="disaster_management">দুর্যোগ ব্যবস্থাপনা</string>
+
+    <!-- Troubleshooting -->
+    <string name="troubleshooting">সমস্যা সমাধান</string>
+    <string name="battery_optimization">ব্যাটারি অপ্টিমাইজেশন</string>
+    <string name="location_services">লোকেশন পরিষেবা</string>
+    <string name="manufacturer_settings">প্রস্তুতকারক সেটিংস</string>
+    <string name="system_checks">সিস্টেম পরীক্ষা</string>
+    <string name="important_notice">গুরুত্বপূর্ণ নোটিশ</string>
+    <string name="common_issues">সাধারণ সমস্যা</string>
+
+    <!-- Safety Tips -->
+    <string name="safety_tips_title">নিরাপত্তা টিপস</string>
+    <string name="tip_of_the_day">আজকের নিরাপত্তা টিপস</string>
+    <string name="search_tips">টিপস খুঁজুন…</string>
+    <string name="all_categories">সব</string>
+    <string name="category_personal">ব্যক্তিগত সুরক্ষা</string>
+    <string name="category_night">রাত ভ্রমণ নিরাপত্তা</string>
+    <string name="category_transport">জনসাধারণের পরিবহন নিরাপত্তা</string>
+    <string name="category_cyber">সাইবার নিরাপত্তা</string>
+    <string name="category_emergency">জরুরি প্রস্তুতি</string>
+    <string name="category_defense">আত্মরক্ষার প্রাথমিক বিষয়</string>
+    <string name="category_fake_call">ফেক কল এবং স্ক্যাম সচেতনতা</string>
+    <string name="category_sos">SOS ব্যবহারের নির্দেশিকা</string>
+    <string name="category_live_tracking">লাইভ ট্র্যাকিং নির্দেশিকা</string>
+
+</resources>

@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">वीमेन सेफ्टी शील्ड</string>
+
+    <!-- Notifications -->
+    <string name="sos_notification_channel">एसओएस अलर्ट</string>
+    <string name="sos_notification_title">एसओएस सक्रिय</string>
+    <string name="sos_notification_message">आपके संपर्कों को आपातकालीन अलर्ट भेज दिया गया है</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">वीमेन सेफ्टी शील्ड</string>
+    <string name="welcome_subtitle">आपकी सुरक्षा, हमारी प्राथमिकता 💖</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">सेफ्टी शील्ड</string>
+    <string name="status_safe">आप सुरक्षित हैं</string>
+    <string name="status_safe_desc">ज़रूरत पड़ने पर मदद के लिए तैयार</string>
+    <string name="status_active">एसओएस सक्रिय</string>
+    <string name="status_active_desc">आपातकालीन अलर्ट भेज दिया गया है</string>
+    <string name="battery_level">बैटरी लेवल</string>
+    <string name="battery_charging">चार्ज हो रहा है</string>
+    <string name="battery_low">बैटरी कम है!</string>
+    <string name="battery_health">बैटरी स्वास्थ्य: %s</string>
+    <string name="battery_health_good">अच्छा</string>
+    <string name="battery_health_overheat">अत्यधिक गर्म</string>
+    <string name="battery_health_dead">खराब</string>
+    <string name="battery_health_over_voltage">ओवर वोल्टेज</string>
+    <string name="battery_health_cold">ठंडा</string>
+    <string name="unknown">अज्ञात</string>
+
+    <!-- Guardians -->
+    <string name="guardians_title">मेरे अभिभावक</string>
+    <string name="guardians_empty_title">कोई अभिभावक नहीं जोड़ा गया</string>
+    <string name="guardians_empty_desc">उन भरोसेमंद लोगों को जोड़ें जो\nआपके आपातकालीन अलर्ट प्राप्त करेंगे</string>
+    <string name="guardians_info">आपका सुरक्षा नेटवर्क - ये अभिभावक आपात स्थिति के दौरान एसएमएस और व्हाट्सएप अलर्ट प्राप्त करेंगे</string>
+    <string name="add_guardian">अभिभावक जोड़ें</string>
+    <string name="delete_guardian">अभिभावक हटाएं</string>
+    <string name="primary_guardian">प्राथमिक अभिभावक</string>
+    <string name="make_primary">प्राथमिक बनाएं</string>
+    <string name="remove_primary">प्राथमिक हटाएं</string>
+    <string name="add_manually">स्वयं जोड़ें</string>
+    <string name="add_from_contacts">संपर्कों से जोड़ें</string>
+
+    <!-- Contacts (Legacy) -->
+    <string name="contacts_title">भरोसेमंद संपर्क</string>
+    <string name="contacts_empty_title">कोई भरोसेमंद संपर्क नहीं</string>
+    <string name="contacts_empty_desc">उन संपर्कों को जोड़ें जो\nआपके आपातकालीन अलर्ट प्राप्त करेंगे</string>
+    <string name="contacts_info">इन संपर्कों को आपात स्थिति के दौरान एसएमएस और व्हाट्सएप अलर्ट प्राप्त होंगे</string>
+    <string name="add_contact">संपर्क जोड़ें</string>
+    <string name="delete_contact">संपर्क हटाएं</string>
+    <string name="primary_contact">प्राथमिक संपर्क</string>
+
+    <!-- History -->
+    <string name="history_title">एसओएस इतिहास</string>
+    <string name="history_empty_title">कोई एसओएस इतिहास नहीं</string>
+    <string name="history_empty_desc">आपके आपातकालीन अलर्ट\nयहाँ दिखाई देंगे</string>
+    <string name="view_on_map">मैप पर देखें</string>
+    <string name="audio_recorded">ऑडियो रिकॉर्ड किया गया</string>
+    <string name="notified">सूचित किया गया: %s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="emergency_triggers">आपातकालीन ट्रिगर</string>
+    <string name="alert_settings">अलर्ट सेटिंग्स</string>
+    <string name="about">के बारे में</string>
+    <string name="power_button">पावर बटन</string>
+    <string name="power_button_desc">एसओएस ट्रिगर करने के लिए पावर बटन को तीन बार दबाएं</string>
+    <string name="volume_button">वॉल्यूम बटन</string>
+    <string name="volume_button_desc">एसओएस ट्रिगर करने के लिए वॉल्यूम अप को 5 बार दबाएं</string>
+    <string name="countdown_duration">काउंटडाउन अवधि</string>
+    <string name="countdown_desc">%d सेकंड</string>
+    <string name="custom_message">कस्टम एसओएस संदेश</string>
+    <string name="custom_message_desc">व्यक्तिगत आपातकालीन संदेश का उपयोग करें</string>
+    <string name="edit_message">संदेश संपादित करें</string>
+    <string name="auto_recording">ऑटो रिकॉर्डिंग</string>
+    <string name="auto_recording_desc">एसओएस के दौरान स्वचालित रूप से ऑडियो रिकॉर्ड करें</string>
+    <string name="app_version">ऐप वर्जन</string>
+    <string name="privacy_policy">गोपनीयता नीति</string>
+    <string name="privacy_policy_desc">हमारी गोपनीयता नीति देखें</string>
+    <string name="terms_of_service">सेवा की शर्तें</string>
+    <string name="terms_desc">नियम और शर्तें देखें</string>
+
+    <!-- Permissions -->
+    <string name="permissions_title">अनुमतियाँ आवश्यक हैं</string>
+    <string name="permissions_subtitle">हमें आपको सुरक्षित रखने के लिए इन अनुमतियों की आवश्यकता है</string>
+    <string name="permission_location">लोकेशन</string>
+    <string name="permission_location_desc">आपात स्थिति में अपना लोकेशन साझा करें</string>
+    <string name="permission_sms">एसएमएस</string>
+    <string name="permission_sms_desc">एसएमएस के माध्यम से आपातकालीन अलर्ट भेजें</string>
+    <string name="permission_phone">फ़ोन</string>
+    <string name="permission_phone_desc">आपातकालीन कॉल करें</string>
+    <string name="permission_microphone">माइक्रोफ़ोन</string>
+    <string name="permission_microphone_desc">आपात स्थिति के दौरान ऑडियो रिकॉर्ड करें</string>
+    <string name="permission_camera">कैमरा</string>
+    <string name="permission_camera_desc">ज़रूरत पड़ने पर फ़ोटो/वीडियो लें</string>
+    <string name="permission_notifications">नोटिफिकेशन</string>
+    <string name="permission_notifications_desc">आपातकालीन अलर्ट दिखाएं</string>
+    <string name="grant_permissions">अनुमति दें</string>
+    <string name="open_settings">सेटिंग्स खोलें</string>
+    <string name="skip_for_now">अभी छोड़ें</string>
+
+    <!-- Dialogs -->
+    <string name="emergency_alert">आपातकालीन अलर्ट</string>
+    <string name="sending_sos_in">एसओएस भेज रहे हैं</string>
+    <string name="seconds">सेकंड में</string>
+    <string name="send_now">अभी भेजें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="delete">हटाएं</string>
+    <string name="save">सहेजें</string>
+    <string name="add">जोड़ें</string>
+    <string name="dismiss">खारिज करें</string>
+    <string name="retry">पुनः प्रयास करें</string>
+    <string name="continue_text">जारी रखें</string>
+
+    <!-- Error Messages -->
+    <string name="error_title">त्रुटि</string>
+    <string name="error_no_contacts">कृपया कम से कम एक भरोसेमंद संपर्क जोड़ें</string>
+    <string name="error_location">लोकेशन प्राप्त करने में असमर्थ</string>
+    <string name="error_sms">एसएमएस भेजने में विफल</string>
+    <string name="error_permission">अनुमति अस्वीकृत</string>
+
+    <!-- Success Messages -->
+    <string name="contact_added">संपर्क सफलतापूर्वक जोड़ा गया</string>
+    <string name="contact_deleted">संपर्क हटा दिया गया</string>
+    <string name="sos_sent">एसओएस अलर्ट भेज दिया गया</string>
+    <string name="sos_cancelled">एसओएस रद्द कर दिया गया</string>
+
+    <!-- Auth -->
+    <string name="login">लॉगिन</string>
+    <string name="register">रजिस्टर</string>
+    <string name="logout">लॉगआउट</string>
+    <string name="email">ईमेल</string>
+    <string name="password">पासवर्ड</string>
+    <string name="confirm_password">पासवर्ड की पुष्टि करें</string>
+    <string name="full_name">पूरा नाम</string>
+    <string name="phone_number">फ़ोन नंबर</string>
+    <string name="welcome_back">वापसी पर स्वागत है</string>
+    <string name="create_account">खाता बनाएं</string>
+    <string name="login_to_account">अपने खाते में लॉगिन करें</string>
+    <string name="join_for_safety">अपनी सुरक्षा के लिए हमसे जुड़ें</string>
+    <string name="dont_have_account">क्या आपका खाता नहीं है?</string>
+    <string name="already_have_account">क्या आपके पास पहले से खाता है?</string>
+    <string name="password_strength_weak">कमज़ोर</string>
+    <string name="password_strength_medium">मध्यम</string>
+    <string name="password_strength_strong">मजबूत</string>
+
+    <!-- Emergency Contacts -->
+    <string name="emergency_contacts">आपातकालीन संपर्क</string>
+    <string name="emergency_helplines">आपातकालीन हेल्पलाइन</string>
+    <string name="police_emergency">पुलिस आपातकालीन</string>
+    <string name="ambulance">एम्बुलेंस</string>
+    <string name="women_helpline">महिला हेल्पलाइन</string>
+    <string name="fire_brigade">दमकल विभाग</string>
+    <string name="call_now">अभी कॉल करें</string>
+    <string name="emergency_info">आपातकालीन सेवाओं को सीधे डायल करने के लिए कॉल बटन पर टैप करें। ये नंबर टोल-फ्री हैं।</string>
+
+    <!-- Misc -->
+    <string name="loading">लोड हो रहा है…</string>
+    <string name="please_wait">कृपया प्रतीक्षा करें…</string>
+    <string name="back">पीछे</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_service_name">वीमेन सेफ्टी ऑटो-व्हाट्सएप</string>
+    <string name="accessibility_service_description">एसओएस के दौरान आपके अभिभावकों को स्वचालित रूप से आपातकालीन व्हाट्सएप संदेश भेजने के लिए उपयोग किया जाता है। यह सेवा केवल आपात स्थिति के दौरान सक्रिय होती है और संदेश भेजने के लिए केवल व्हाट्सएप के साथ इंटरैक्ट करती है।</string>
+
+    <!-- SOS Alert Messages -->
+    <string name="sos_whatsapp_header">🚨 आपातकालीन अलर्ट! 🚨</string>
+    <string name="sos_whatsapp_body">मैं %1$s हूँ और मुझे मदद चाहिए!</string>
+    <string name="sos_live_location">मेरा लाइव लोकेशन: %1$s</string>
+    <string name="sos_coordinates">निर्देशांक: %1$.6f, %2$.6f</string>
+    <string name="sos_time">समय: %1$s</string>
+    <string name="sos_help_immediate">कृपया मेरी तुरंत मदद करें!</string>
+    <string name="battery">बैटरी: %1$d%%</string>
+    <string name="sos_sms_default">🚨 आपातकालीन! मुझे मदद चाहिए!</string>
+    <string name="location_text">लोकेशन: %1$s</string>
+
+    <!-- Language -->
+    <string name="language">भाषा</string>
+    <string name="select_language">भाषा चुनें</string>
+    <string name="english">अंग्रेज़ी</string>
+    <string name="hindi">हिंदी</string>
+    <string name="bengali">बंगाली</string>
+
+    <!-- Navigation & Tracking -->
+    <string name="safe_nav">सुरक्षित नेविगेशन</string>
+    <string name="live_track">लाइव ट्रैक</string>
+    <string name="start_sharing">शेयर करना शुरू करें</string>
+    <string name="stop_tracking">ट्रैकिंग बंद करें</string>
+    <string name="safe_navigation">सुरक्षित नेविगेशन</string>
+    <string name="eta">पहुंचने का समय</string>
+    <string name="distance">दूरी</string>
+    <string name="start_safe_navigation">सुरक्षित नेविगेशन शुरू करें</string>
+    <string name="safest">सबसे सुरक्षित</string>
+    <string name="safety_score">सुरक्षा स्कोर: %d%%</string>
+
+    <!-- History Extra -->
+    <string name="cancelled">रद्द कर दिया गया</string>
+    <string name="delete_history">इतिहास हटाएं</string>
+
+    <!-- Guardians Extra -->
+    <string name="primary_guardians">प्राथमिक अभिभावक</string>
+    <string name="other_guardians">अन्य अभिभावक</string>
+
+    <!-- Auth Extra -->
+    <string name="registration_failed">पंजीकरण विफल</string>
+    <string name="login_failed">लॉगिन विफल</string>
+    <string name="please_fill_fields">कृपया सभी फ़ील्ड भरें</string>
+    <string name="ok">ठीक है</string>
+    <string name="show_password">पासवर्ड दिखाएं</string>
+    <string name="hide_password">पासवर्ड छुपाएं</string>
+
+    <!-- Permissions Extra -->
+    <string name="background_location">बैकग्राउंड लोकेशन</string>
+    <string name="auto_whatsapp">ऑटो व्हाट्सएप</string>
+
+    <!-- Emergency Extra -->
+    <string name="important_note">महत्वपूर्ण नोट</string>
+    <string name="child_helpline">चाइल्ड हेल्पलाइन</string>
+    <string name="national_emergency">राष्ट्रीय आपातकालीन</string>
+    <string name="disaster_management">आपदा प्रबंधन</string>
+
+    <!-- Troubleshooting -->
+    <string name="troubleshooting">समस्या निवारण</string>
+    <string name="battery_optimization">बैटरी अनुकूलन</string>
+    <string name="location_services">लोकेशन सेवाएं</string>
+    <string name="manufacturer_settings">निर्माता सेटिंग्स</string>
+    <string name="system_checks">सिस्टम जांच</string>
+    <string name="important_notice">महत्वपूर्ण सूचना</string>
+    <string name="common_issues">सामान्य समस्याएं</string>
+
+    <!-- Safety Tips -->
+    <string name="safety_tips_title">सुरक्षा सुझाव</string>
+    <string name="tip_of_the_day">आज का सुरक्षा सुझाव</string>
+    <string name="search_tips">सुझाव खोजें…</string>
+    <string name="all_categories">सभी</string>
+    <string name="category_personal">व्यक्तिगत सुरक्षा</string>
+    <string name="category_night">रात की यात्रा सुरक्षा</string>
+    <string name="category_transport">सार्वजनिक परिवहन सुरक्षा</string>
+    <string name="category_cyber">साइबर सुरक्षा</string>
+    <string name="category_emergency">आपातकालीन तैयारी</string>
+    <string name="category_defense">आत्मरक्षा की बुनियादी बातें</string>
+    <string name="category_fake_call">फर्जी कॉल और घोटाले के प्रति जागरूकता</string>
+    <string name="category_sos">SOS उपयोग मार्गदर्शन</string>
+    <string name="category_live_tracking">लाइव ट्रैकिंग मार्गदर्शन</string>
+
+</resources>
